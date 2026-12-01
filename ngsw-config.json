@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "assetGroups": [
+    { "name": "app", "installMode": "prefetch",
+      "resources": { "files": ["/index.html", "/manifest.webmanifest", "/*.css", "/*.js", "/assets/**"] } },
+    { "name": "posters", "installMode": "lazy",
+      "resources": { "urls": ["https://static.tvmaze.com/**"] } }
+  ]
+}
